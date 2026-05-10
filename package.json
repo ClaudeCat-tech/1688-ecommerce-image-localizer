@@ -1,0 +1,16 @@
+{
+  "name": "1688-ecommerce-image-localizer-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Helper scripts for the 1688 ecommerce image localizer Codex skill.",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "scripts": {
+    "capture": "node scripts/1688-capture.mjs",
+    "generate": "node scripts/run-image2-batch.mjs",
+    "logo": "node scripts/apply-logo.mjs",
+    "verify": "node scripts/verify-delivery.mjs"
+  }
+}
